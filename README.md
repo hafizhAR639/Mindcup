@@ -300,60 +300,10 @@ Every technical decision in MindCup is driven by genuine business needs and prod
 
 This project is licensed under the MIT License - see below for how to add the license file.
 
-### Adding MIT License
-
-To add MIT License to this repository:
-
-1. **Create LICENSE file** in the root directory:
-
-```bash
-touch LICENSE
-```
-
-2. **Add MIT License text** to the LICENSE file:
-
-```text
-MIT License
-
-Copyright (c) 2026 [Your Name]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-3. **Commit the LICENSE file**:
-
-```bash
-git add LICENSE
-git commit -m "Add MIT License"
-```
-
-**Why MIT License?**
-- Most permissive open-source license
-- Allows commercial and private use
-- Simple and business-friendly
-- Widely recognized in the developer community
-
----
 
 ## Links & Resources
 
-- **GitHub Repository:** https://github.com/your-username/mindcup
+- **GitHub Repository:** https://github.com/hafizhAR639/mindcup
 - **Local Development:** Frontend `http://localhost:5173` | Backend `http://localhost:5000`
 - **Documentation:** [DEPLOYMENT.md](DEPLOYMENT.md) | [SECURITY.md](SECURITY.md)
 - **License:** MIT License
