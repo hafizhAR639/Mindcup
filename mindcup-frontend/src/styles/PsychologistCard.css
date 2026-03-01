@@ -1,0 +1,174 @@
+:root {
+  --coffee-brown: #4b3832;
+  --wellness-red: #d66853;
+  --cream-beige: #f5f5dc;
+  --light-brown: #8b7355;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.psychologist-container {
+  text-align: center;
+}
+
+.psychologist-container h2 {
+  font-size: 2rem;
+  color: var(--coffee-brown);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--light-brown);
+  margin-bottom: 2rem;
+}
+
+.psychologists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.psychologist-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid var(--wellness-red);
+  transition: var(--transition);
+
+  &:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+  }
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.card-header h3 {
+  font-size: 1.3rem;
+  color: var(--coffee-brown);
+  text-align: left;
+}
+
+.tier-badge {
+  background-color: var(--wellness-red);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.experience-info {
+  margin-bottom: 0.8rem;
+}
+
+.experience {
+  display: inline-block;
+  background-color: rgba(75, 56, 50, 0.1);
+  color: var(--coffee-brown);
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.vibe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.vibe-tag {
+  background-color: rgba(212, 104, 83, 0.15);
+  color: var(--wellness-red);
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.bio-text {
+  font-size: 0.85rem;
+  color: var(--light-brown);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  text-align: left;
+  background-color: #f9f9f9;
+  padding: 0.8rem;
+  border-radius: 6px;
+}
+
+.price-section {
+  margin-bottom: 1.5rem;
+}
+
+.price {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--wellness-red);
+}
+
+.consultation-text {
+  font-size: 0.85rem;
+  color: var(--light-brown);
+}
+
+.select-btn {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: var(--wellness-red);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+
+  &:hover {
+    background-color: #c25a45;
+    transform: scale(1.02);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.back-btn {
+  background-color: transparent;
+  border: 2px solid var(--light-brown);
+  color: var(--light-brown);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  transition: var(--transition);
+
+  &:hover {
+    background-color: var(--light-brown);
+    color: white;
+  }
+}
+
+@media (max-width: 768px) {
+  .psychologists-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .psychologist-container h2 {
+    font-size: 1.5rem;
+  }
+}

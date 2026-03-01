@@ -1,0 +1,291 @@
+:root {
+  --coffee-brown: #4b3832;
+  --wellness-red: #d66853;
+  --cream-beige: #f5f5dc;
+  --light-brown: #8b7355;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.checkout-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.checkout-container h2 {
+  font-size: 2rem;
+  color: var(--coffee-brown);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.checkout-summary {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  border-left: 4px solid var(--wellness-red);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #eee;
+  color: var(--coffee-brown);
+}
+
+.summary-item:last-of-type {
+  border-bottom: none;
+}
+
+.price {
+  font-weight: 600;
+  color: var(--wellness-red);
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 2px solid var(--wellness-red);
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--coffee-brown);
+}
+
+.total-price {
+  color: var(--wellness-red);
+  font-size: 1.3rem;
+}
+
+.checkout-form {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: var(--coffee-brown);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: var(--transition);
+
+  &:focus {
+    outline: none;
+    border-color: var(--wellness-red);
+    box-shadow: 0 0 0 3px rgba(212, 104, 83, 0.1);
+  }
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--wellness-red);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+
+  &:hover:not(:disabled) {
+    background-color: #c25a45;
+    transform: scale(1.02);
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  /* Checkout Disclaimer */
+  .checkout-disclaimer {
+    background: rgba(255, 200, 100, 0.12);
+    border: 1px solid rgba(240, 173, 78, 0.5);
+    border-left: 4px solid #f0ad4e;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1.5rem 0;
+  }
+
+  .disclaimer-title {
+    margin-bottom: 0.75rem;
+    color: var(--coffee-brown) !important;
+    font-size: 0.92rem;
+  }
+
+  .disclaimer-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .disclaimer-list li {
+    padding: 0.4rem 0;
+    padding-left: 1.2rem;
+    position: relative;
+    color: var(--light-brown);
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+
+  .disclaimer-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #ec971f;
+    font-weight: bold;
+  }
+
+  .disclaimer-list strong {
+    color: var(--coffee-brown);
+  }
+
+  }
+}
+
+.back-btn {
+  display: block;
+  margin: 0 auto;
+  background-color: transparent;
+  border: 2px solid var(--light-brown);
+  color: var(--light-brown);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: var(--transition);
+
+  &:hover {
+    background-color: var(--light-brown);
+    color: white;
+  }
+}
+
+/* Success State */
+.success-state {
+  text-align: center;
+}
+
+.success-message {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.success-message h2 {
+  color: var(--wellness-red);
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.success-message > p:first-of-type {
+  color: var(--light-brown);
+  margin-bottom: 2rem;
+}
+
+.voucher-card {
+  background: linear-gradient(135deg, rgba(212, 104, 83, 0.1) 0%, rgba(75, 56, 50, 0.05) 100%);
+  border: 2px dashed var(--wellness-red);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.voucher-card h3 {
+  color: var(--coffee-brown);
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.voucher-code {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--wellness-red);
+  font-family: 'Courier New', monospace;
+  margin: 0.5rem 0;
+  letter-spacing: 2px;
+}
+
+.voucher-hint {
+  color: var(--light-brown);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.booking-summary {
+  text-align: left;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.booking-summary h3 {
+  color: var(--coffee-brown);
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.booking-summary p {
+  color: var(--coffee-brown);
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.reset-btn {
+  background-color: var(--coffee-brown);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: var(--transition);
+  margin-top: 1.5rem;
+
+  &:hover {
+    background-color: var(--light-brown);
+    transform: scale(1.02);
+  }
+}
+
+@media (max-width: 768px) {
+  .checkout-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .checkout-summary,
+  .checkout-form,
+  .success-message {
+    padding: 1rem;
+  }
+}

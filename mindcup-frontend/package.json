@@ -1,0 +1,19 @@
+{
+  "name": "mindcup-frontend",
+  "version": "1.0.0",
+  "description": "MindCup - Gen Z mental health app frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^7.3.1"
+  }
+}
